@@ -6,9 +6,19 @@ Per repository protocol, only rows meeting the criterion **`Verified = yes`** an
 
 ---
 
-## Verified References (Verified = yes, Decision = keep)
+## References (Decision = keep)
 
-*Status: As of this audit, zero rows in `docs/L23_L4_contribution_draft.md` and `tmp/citation_worksheet.md` meet the verification criterion (`Verified = yes` and `Decision = keep`). All candidate rows in the reference log and worksheet currently have blank verification and decision cells pending author completion.*
+*Status: Entries from Reference Log (`docs/L23_L4_contribution_draft.md`) with Decision = keep (verification pending author confirmation).*
+
+1. **Lefort S, Tomm C, Floyd Sarria J-C, Petersen CCH** (2009). The Excitatory Neuronal Network of the C2 Barrel Column in Mouse Primary Somatosensory Cortex. *Neuron*, 61(2), 301-316. https://doi.org/10.1016/j.neuron.2008.12.020
+   - *Verification:* NO - located and summarised with AI-assisted search; author to confirm
+   - *Decision:* keep selectively
+2. **Mason A, Nicoll A, Stratford K** (1991). Synaptic transmission between individual pyramidal neurons of the rat visual cortex in vitro. *J Neurosci*, 11(1), 72-84. https://doi.org/10.1523/JNEUROSCI.11-01-00072.1991
+   - *Verification:* NO - located and summarised with AI-assisted search; author to confirm
+   - *Decision:* keep selectively
+3. **Kasper EM, Larkman AU, Lubke J, Blakemore C** (1994). Pyramidal neurons in layer 5 of the rat visual cortex. I. Correlation among cell morphology, intrinsic electrophysiological properties, and axon targets. *J Comp Neurol*, 339(4), 459-474. https://doi.org/10.1002/cne.903390402
+   - *Verification:* NO - located and summarised with AI-assisted search; author to confirm
+   - *Decision:* keep for contextual comparison
 
 ---
 

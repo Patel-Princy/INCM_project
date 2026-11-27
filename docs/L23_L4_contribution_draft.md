@@ -42,4 +42,8 @@ TO BE WRITTEN BY AUTHOR
 
 | Citation | DOI / link | Species and brain area | Supports which statement | Verified by author (yes/no) | Decision |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| | | | | | |
+| Lefort S, Tomm C, Floyd Sarria J-C, Petersen CCH (2009). The Excitatory Neuronal Network of the C2 Barrel Column in Mouse Primary Somatosensory Cortex. Neuron 61(2):301-316. | 10.1016/j.neuron.2008.12.020 | mouse, barrel cortex (S1), P18-21 | resting potential, input resistance, rheobase, AP threshold by layer (Table 1). Limitations: somatosensory not visual cortex; young animals; no regular-spiking, adaptation or sag claims. | NO - located and summarised with AI-assisted search; author to confirm | keep selectively |
+| Mason A, Nicoll A, Stratford K (1991). Synaptic transmission between individual pyramidal neurons of the rat visual cortex in vitro. J Neurosci 11(1):72-84. | 10.1523/JNEUROSCI.11-01-00072.1991 | rat, visual cortex, layer 2/3, age not stated | membrane measurements and synaptic transmission (numbers not independently confirmed). Limitations: rat; not a source for firing pattern. | NO - located and summarised with AI-assisted search; author to confirm | keep selectively |
+| Kasper EM, Larkman AU, Lubke J, Blakemore C (1994). Pyramidal neurons in layer 5 of the rat visual cortex. I. Correlation among cell morphology, intrinsic electrophysiological properties, and axon targets. J Comp Neurol 339(4):459-474. | 10.1002/cne.903390402 | rat, visual cortex, layer 5 | bursting vs non-bursting classes; input resistance and time constant differences (abstract-level only). Limitations: rat; not a source for sag, rheobase or adaptation. | NO - located and summarised with AI-assisted search; author to confirm | keep for contextual comparison |
+
+REMOVED: Markram et al. 1997 (J Physiol): synaptic physiology; does not support intrinsic-property claims.
