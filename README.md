@@ -349,28 +349,25 @@ Execute the three standalone scripts in the following exact order:
 
 ## Author contributions & disclosures
 
-<!-- ================================================================= -->
-<!-- TEMPLATE: FILL IN BEFORE FINAL COURSE SUBMISSION                  -->
-<!-- ================================================================= -->
+### Author contributions (DRAFT: pending confirmation by both authors)
 
-### Author contributions
+- **Princy Patel:** Python scripts `data_loader.py`, `fhn_simulation.py` and `evaluate_models.py` (872 lines in total per git) for NWB data extraction for the Layer 2/3 (specimen 318808427) and Layer 5 (specimen 471129934) cells, a simplified dimensionless forward-Euler FitzHugh-Nagumo calibration and simulation, and evaluation metrics and figures; two literature-review drafts (`TEAMMATE_LAYER_L23_LITERATURE_REVIEW.md` and `TEAMMATE_LAYER_L5_LITERATURE_REVIEW.md`; the L5 draft is supplementary and not integrated, and attributions that could not be verified were removed); README status, authorship, run-instruction and disclosure sections; a reference log of three references pending verification. Note: `model_evaluation_metrics.csv` and the F-I figures read `results/phase4c/fhn_detailed_comparison.csv`, so the FHN and detailed-model values in them come from Ashish's models; only the voltage-comparison figures use the Euler FHN. NOT completed by Princy: P-1 to P-7 (`docs/L23_L4_contribution_draft.md`) and the Layer 2/3 and Layer 4 entries of `docs/population_selection_rationale.md`. [AUTHOR TO CONFIRM OR CORRECT]
+- **Ashish Beniwal:** [TO BE WRITTEN BY ASHISH]
 
-- **Princy Patel:**
-  - [CONTRIBUTION DESCRIPTION]
-- **Ashish Beniwal:**
-  - [CONTRIBUTION DESCRIPTION]
+### AI-use disclosure (DRAFT: pending confirmation by both authors)
 
-### AI-use disclosure
-
-In accordance with university course academic integrity policies, the use of generative AI / coding assistance tools in this project is disclosed below:
+In accordance with university course academic integrity policies, the use of generative AI / coding assistance tools in this project is disclosed below.
 
 | Tool / Model | Task / Scope of Assistance | Verification & Independent Checks Performed |
 | :--- | :--- | :--- |
-| `[TOOL]` | `[TASK]` | `[WHAT I VERIFIED YOURSELF]` |
-| `[TOOL]` | `[TASK]` | `[WHAT I VERIFIED YOURSELF]` |
+| Claude (Anthropic) | Explaining the project and repository; reviewing repository state and branches; drafting prompts for Antigravity and messages to the teammate; locating candidate papers and summarising their metadata | [AUTHOR TO COMPLETE: what I personally checked] |
+| Antigravity | Git operations (branching, merging, pushing), running the student scripts, provenance and consistency reports, DOI metadata checks, document scaffolds, applying text edits specified in prompts | [AUTHOR TO COMPLETE: e.g. diffs reviewed before commits were approved] |
+| [OTHER TOOL, IF ANY: NAME IT] | Citation metadata and paper-summary audit tables | Crossref confirmed the DOIs, authors, years, titles and journals of three references; the content of the papers has NOT been independently verified by the authors [AUTHOR TO CONFIRM] |
+| [TOOL FOR ASHISH] | [TO BE WRITTEN BY ASHISH] | [TO BE WRITTEN BY ASHISH] |
 
-**Statement of Responsibility:**  
-[STATEMENT: e.g., All submitted code, derivations, numerical calculations, and report conclusions were independently reviewed, verified, and understood by the authors.]
+Who wrote and edited `data_loader.py`, `fhn_simulation.py` and `evaluate_models.py`, and with which tool: [AUTHOR TO COMPLETE]
+
+**Statement of Responsibility:** [TO BE WRITTEN BY BOTH AUTHORS AFTER VERIFICATION]
 
 ---
 
