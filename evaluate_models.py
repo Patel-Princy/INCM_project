@@ -82,7 +82,10 @@ def compute_heldout_metrics() -> pd.DataFrame:
         mae_spikes_det = float(sub["spikes_delta_det"].abs().mean())
         mae_spikes_fhn = float(sub["spikes_delta_fhn"].abs().mean())
         
-        # Firing rate difference (Hz)
+        # Signed mean over held-out sweeps of (spike count in the 1.0 s step, model minus recorded).
+        # Numerically equal to the firing-rate difference in Hz because the step is 1.0 s.
+        # Positive means the model fires more than recorded.
+        # Over- and under-firing sweeps can cancel; see the mean absolute spike error columns for unsigned error.
         mean_rate_diff_det = float(sub["spikes_delta_det"].mean())  # 1s duration
         mean_rate_diff_fhn = float(sub["spikes_delta_fhn"].mean())
         
