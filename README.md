@@ -1,6 +1,7 @@
 # How Much Biological Detail Does a Neuron Model Need?
 
 **Course:** Introduction to Neural and Cognitive Modelling (INCM)  
+**Institution:** International Institute of Information Technology Hyderabad (IIIT Hyderabad)  
 **Repository:** `Patel-Princy/INCM_project` · **Submission branch:** `submission-final` *(branched from `disclosure-draft`; `main` preserved unchanged)*
 
 ---
@@ -125,8 +126,9 @@ python evaluate_models.py
   - HTML: [`results/phase5/FINAL_RESEARCH_REPORT.html`](results/phase5/FINAL_RESEARCH_REPORT.html)
   - PDF (12 pages): [`results/phase5/FINAL_RESEARCH_REPORT.pdf`](results/phase5/FINAL_RESEARCH_REPORT.pdf)
 - **IEEE Conference Paper:**
-  - PDF (6 pages): [`submission/ieee_paper/IEEE_paper.pdf`](submission/ieee_paper/IEEE_paper.pdf)
+  - PDF (5+1 pages): [`submission/ieee_paper/IEEE_paper.pdf`](submission/ieee_paper/IEEE_paper.pdf)
   - LaTeX Source & QA: [`submission/ieee_paper/IEEE_paper.tex`](submission/ieee_paper/IEEE_paper.tex), [`submission/ieee_paper/IEEE_PAPER_QA.md`](submission/ieee_paper/IEEE_PAPER_QA.md)
+- **Presentation Slides:** Not yet present in the repository (to be prepared by the authors for the <12-minute presentation).
 - **Key Data & Figures:**
   - Held-out summary & comparison: [`results/phase4c/population_summary.csv`](results/phase4c/population_summary.csv), [`results/phase4c/fhn_detailed_comparison.csv`](results/phase4c/fhn_detailed_comparison.csv)
   - FHN parameters & bifurcation audits: [`results/phase4b/fhn_fitted_parameters.csv`](results/phase4b/fhn_fitted_parameters.csv), [`results/phase4c3/`](results/phase4c3/)
@@ -146,10 +148,10 @@ python evaluate_models.py
 
 ## I. Authors and Contributions
 
-- **Ashish Beniwal (`Ashish-Beniwal004`):** Main research pipeline (Phases 0–5F): Allen Cell Types inventory & candidate selection (`src/data_audit/`), NWB validation & NEURON perisomatic/all-active evaluations (`results/phase1/`–`phase3c/`), dimensional 8-parameter RK4 FHN solver (`src/models/fitzhugh_nagumo.py`), Nelder–Mead calibration (`src/calibration/fhn_calibration.py`), bifurcation/Pareto audits (`results/phase4a/`–`phase4c3/`), 451-test suite (`tests/`), synthesis, and `FINAL_RESEARCH_REPORT`.
-- **Princy Patel (`Patel-Princy`):** Student exploratory pipeline (`data_loader.py`, `fhn_simulation.py`, `evaluate_models.py`, `requirements-student.txt`) for L2/3 and L5, supplementary literature drafts (`TEAMMATE_LAYER_L23_LITERATURE_REVIEW.md`, `TEAMMATE_LAYER_L5_LITERATURE_REVIEW.md`), and initial integration/disclosure scaffolds.
+- **First Author — Ashish Beniwal (`Ashish-Beniwal004`):** Research methodology and experimental design, scientific interpretation and analysis of results, research coordination and project integration, plus the main-study pipeline (Phases 0–5F: Allen inventory, NWB validation, NEURON evaluations, dimensional 8-parameter RK4 FHN solver, Nelder–Mead calibration, bifurcation/Pareto audits, 451-test suite, and `FINAL_RESEARCH_REPORT`).
+- **Second Author — Princy Patel (`Patel-Princy`):** Student exploratory pipeline (`data_loader.py`, `fhn_simulation.py`, `evaluate_models.py`, `requirements-student.txt`) for L2/3 and L5, supplementary literature drafts (`TEAMMATE_LAYER_L23_LITERATURE_REVIEW.md`, `TEAMMATE_LAYER_L5_LITERATURE_REVIEW.md`), and repository integration/documentation scaffolds.
 
-Detailed per-phase commit provenance, AI-assistance disclosures, and the pending author sign-off checklist are maintained in [`docs/AUTHOR_CONTRIBUTIONS_AND_DISCLOSURES.md`](docs/AUTHOR_CONTRIBUTIONS_AND_DISCLOSURES.md).
+Detailed per-phase commit provenance and AI-use disclosures (per the Teaching Assistant's clarification that AI coding/debugging assistance must be disclosed: **Kiro**, **Antigravity**, **Gemini**, **Qoder**, and **Claude** assisted with coding, debugging, synthesis, and documentation, with the authors remaining responsible for reviewing, validating, and explaining all code and results) are documented in [`docs/AUTHOR_CONTRIBUTIONS_AND_DISCLOSURES.md`](docs/AUTHOR_CONTRIBUTIONS_AND_DISCLOSURES.md).
 
 ---
 

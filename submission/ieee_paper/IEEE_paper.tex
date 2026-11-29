@@ -11,10 +11,10 @@
 
 \author{
 \IEEEauthorblockN{Ashish Beniwal}
-\IEEEauthorblockA{\textit{Author affiliation pending confirmation}}
+\IEEEauthorblockA{International Institute of Information Technology Hyderabad\\Hyderabad, India}
 \and
 \IEEEauthorblockN{Princy Patel}
-\IEEEauthorblockA{\textit{Author affiliation pending confirmation}}
+\IEEEauthorblockA{International Institute of Information Technology Hyderabad\\Hyderabad, India}
 }
 
 \begin{document}
@@ -28,7 +28,7 @@ This study evaluates how much biological detail is required to reproduce selecte
 computational neuroscience, neuron models, Allen Cell Types Database, NEURON, FitzHugh--Nagumo, model reduction, electrophysiology
 \end{IEEEkeywords}
 
-\noindent\textit{Author declaration:} Ashish Beniwal and Princy Patel are the repository-listed authors. Individual contribution scopes and institutional affiliations remain pending confirmation and are not represented as approved declarations.
+\noindent\textit{Course project:} Introduction to Neural and Cognitive Modelling, IIIT Hyderabad. Repository: \url{https://github.com/Patel-Princy/INCM_project}.
 
 \section{Introduction and Literature Review}
 
@@ -88,7 +88,7 @@ Step RMSE was evaluated from 1020--2020 ms; overall RMSE covered the complete sw
 \subsection{Pooled held-out performance}
 Across 109 sweeps, biological recordings spiked in 40; detailed models spiked in 24; FHN spiked in 44. The confusion matrix was 37 TP, 7 FP, 3 FN, and 62 TN, yielding FHN sensitivity 92.5\% and specificity 89.9\%. Detailed models yielded TP 24, FP 0, FN 16, and TN 69, with 60.0\% sensitivity and 100\% specificity.
 
-Table~\ref{tab:results} summarizes population-level waveform performance. Detailed step RMSE ranged from 4.15--8.30 mV, while FHN ranged from 12.36--23.73 mV. FHN correlated strongly with biological charging time course on mutually subthreshold sweeps, with $r^2=0.9249$--0.9952. However, test-pulse input resistance was not steady-state input resistance; FHN under-predicted steady-state subthreshold deflections by approximately threefold.
+Table~\ref{tab:results} summarizes population-level waveform performance. Detailed step RMSE ranged from 4.15--8.30 mV, while FHN ranged from 12.36--23.73 mV. Across mutually subthreshold sweeps, FHN mean step voltages showed high squared Pearson correlation ($r^2=0.9249$--$0.9952$, rising to $0.9960$--$0.9988$ on hyperpolarizing sweeps) with recorded mean step voltages, reflecting steady-state $I$--$V$ linearity. However, test-pulse input resistance was not steady-state input resistance; FHN under-predicted steady-state subthreshold deflections by approximately threefold.
 
 \begin{table}[t]
 \caption{Held-out population summary}
@@ -127,7 +127,7 @@ For all four calibrated parameter sets, positive first Lyapunov coefficients sup
 
 FHN performed well for passive charging shape and threshold gating because the calibration constrains resting level, apparent input resistance, and near-threshold dynamics. It should not be interpreted as superior overall: lower sensitivity in detailed models reflects calibration and baseline artifacts in selected populations, while FHN adds near-threshold false positives.
 
-Detailed models preserved waveform shape and moderate F-I scaling better than FHN, but their performance was also parameter- and protocol-sensitive. Population A’s $+60$ pA rheobase shift and high-current overfiring illustrate that greater conductance detail does not eliminate calibration bias or high-current mismatch.
+Detailed models preserved waveform shape and moderate F-I scaling better than FHN, but their performance was also parameter- and protocol-sensitive. In Populations A and C, the detailed model overestimates the biological COARSE rheobase by $+60$ pA, and in Population A it overfired at high current levels. More conductances does not eliminate calibration bias or high-current mismatch.
 
 The main structural FHN limitations follow from the two-dimensional state space. Sustained adaptation, fine action-potential waveform, and the latency-frequency decoupling observed in Population D require at least an additional slow process under the tested formulation~\cite{benda2003,pospischil2008}. Missing inward sag is consistent with the absence of an $I_h$-like mechanism. Population-specific mechanism hypotheses are not confirmed by this dataset: Na$^+$-inactivation and depolarization-block interpretations are external hypotheses~\cite{fleidervish1996,bianchi2012,prescott2008}, while corticothalamic and other layer roles remain context~\cite{crandall2015,olsen2012}. These conclusions are dynamical predictions of the tested model, not claims that individual ionic channels or projection classes were measured.
 
@@ -152,6 +152,8 @@ Adaptation/timing & Adaptive or 3+ variable & FHN limit cycles become stationary
 
 FHN, Hodgkin--Huxley conductance modeling, and cortical-layer literature are established; this work does not claim a new FHN formulation or universal model reduction theorem. Its contribution is the frozen three-way empirical comparison across four Allen VISp specimens, with 109 held-out sweeps and direct reporting of threshold, spike-count, waveform, adaptation, and subthreshold behavior. It also separates analytical subcritical Hopf classification from numerical stable-cycle extinction estimates and documents where model superiority depends on the prediction task.
 
+\textit{Individual Contributions:} Ashish Beniwal (first author) led the research methodology, experimental design, 109-sweep held-out evaluation of the detailed and dimensional RK4 FHN models, dynamical analysis, scientific interpretation, and project integration. Princy Patel (second author) developed the separate standalone dimensionless forward-Euler FHN pipeline for L2/3 and L5, generating its held-out Euler evaluation metrics and calibration-window voltage-comparison overlays, and contributed layer literature drafts and repository documentation (the F--I curve plots in \texttt{evaluate\_models.py} visualize Ashish's Phase 4C RK4 FHN and Detailed NEURON data). Code and frozen results are available at \url{https://github.com/Patel-Princy/INCM_project}.
+
 \section{Conclusion and Limitations}
 
 The tested dimensional FHN preserved the time course of passive charging and macroscopic threshold gating, with 92.5\% sensitivity, but under-predicted steady-state subthreshold gain and sacrificed specificity and waveform fidelity. Detailed models better reproduced step voltage trajectories but missed 16 biological spiking sweeps and showed population-specific calibration errors.
@@ -162,7 +164,6 @@ Appropriate model choice therefore depends on the intended task: FHN is attracti
 Priority extensions include multi-specimen population sampling, projection-identified recordings, and steady-state-calibrated reduced models. Standardized filtering and differentiation would permit stronger kinetic benchmarking. A three-variable adaptive system or calcium-dependent recovery process could test whether sustained adaptation and latency-frequency decoupling are restored. These extensions would test generalization beyond the four-sample evidence base.
 
 \clearpage
-\section*{References}
 \scriptsize
 \begin{thebibliography}{30}
 \bibitem{hodgkin1952} A. L. Hodgkin and A. F. Huxley, “A quantitative description of membrane current and its application to conduction and excitation in nerve,” J. Physiol., vol. 117, no. 4, pp. 500–544, 1952.

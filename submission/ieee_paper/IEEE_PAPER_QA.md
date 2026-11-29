@@ -37,6 +37,6 @@ Both are copied from existing Phase 4C repository outputs.
 
 ## Authorship and Citations
 
-Ashish Beniwal and Princy Patel are the repository-listed authors. Institutional affiliations and individual contribution approval remain placeholders pending author confirmation.
+Ashish Beniwal (first author) and Princy Patel (second author), International Institute of Information Technology Hyderabad, Hyderabad, India, are the confirmed authors for the course *Introduction to Neural and Cognitive Modelling*. Individual contribution summaries and the public GitHub repository URL (`https://github.com/Patel-Princy/INCM_project`) are included in Section VI.
 
 The bibliography retains 30 entries and caveats for Stage 1 references verified only through abstracts or public tables. Cross-area and cross-species sources are not presented as direct VISp evidence.

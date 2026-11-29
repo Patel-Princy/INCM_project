@@ -2,11 +2,12 @@
 ## Evaluating Conductance-Based Multi-Compartment versus Dimensional FitzHugh–Nagumo Reductions Across Four Mouse Visual Cortex Populations
 
 **Course:** Introduction to Neural and Cognitive Modelling (INCM)  
+**Institution:** International Institute of Information Technology Hyderabad (IIIT Hyderabad)  
 **Academic Milestone:** Phase 5F Integrated Final Research Report (Layers 4, 2/3, 5, and 6a Biological Context & Completion Sprint Synthesis)
 **Repository:** `Patel-Princy/INCM_project`  
-**Branch:** `disclosure-draft`
+**Branch:** `submission-final`
 **Date:** November 2026  
-**Authors:** Ashish Beniwal & Princy Patel (INCM Project Team; author order and final attribution pending human confirmation)
+**Authors:** Ashish Beniwal (First Author) & Princy Patel (Second Author)
 
 ---
 

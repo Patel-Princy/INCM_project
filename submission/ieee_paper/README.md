@@ -15,4 +15,4 @@ Outputs:
 - `IEEE_paper.tex`
 - `IEEE_paper_source.md`
 
-Author affiliations and the status of the author contribution/AI-disclosure declarations remain to be confirmed by Ashish Beniwal and Princy Patel.
+Authors: Ashish Beniwal (First Author) and Princy Patel (Second Author), International Institute of Information Technology Hyderabad (IIIT Hyderabad).
