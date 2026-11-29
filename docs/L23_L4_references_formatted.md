@@ -1,5 +1,7 @@
 # Formatted References for Layer 2/3 and Layer 4 Contribution
 
+**Document Review Record:** Reviewed by Ashish Beniwal and Princy Patel on **29 November 2026**. *(This confirms review of the reference document itself, not automatic verification of every cited paper. Every individual `Author Confirmation: NO` entry below remains unchanged until the relevant original paper and its cited claim have been personally checked.)*
+
 This document formats literature references supporting the Layer 2/3 and Layer 4 contribution (`docs/L23_L4_contribution_draft.md`) and `docs/population_selection_rationale.md` in the exact bibliographic style of `results/phase5/FINAL_RESEARCH_REPORT.md` (§16 References).
 
 > **Stage 1 Verification & Publication Gate Notice:**

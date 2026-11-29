@@ -3,7 +3,7 @@
 **Project:** How Much Biological Detail Does a Neuron Model Need?  
 **Course:** Introduction to Neural and Cognitive Modelling (INCM)  
 **Repository:** `Patel-Princy/INCM_project` (`submission-final` branch)  
-**Status:** **Author order & affiliation confirmed (Ashish Beniwal first, Princy Patel second; IIIT Hyderabad); specific script/citation sign-offs and Statement of Responsibility remain pending author review**
+**Status:** **Joint project-document review and responsibility confirmation completed (29 November 2026); unrecovered per-script AI-tool attribution and unverified individual source citations remain explicitly qualified**
 
 ---
 
@@ -74,5 +74,17 @@ Both authors should confirm or revise the following statements before signature:
 | Student Pipeline & `disclosure-draft` Commits | Claude (Anthropic), Antigravity | `[PRINCY TO CONFIRM: personal review of 3 scripts, paper content verification, diff review]` |
 | Completion Sprint (`disclosure-draft` / `submission-final`) | Antigravity & Gemini Sprint/Audit Agents (NCBI PMC/PubMed verification, numeric/code/figure audits, manuscript & PDF rebuild) | `[ASHISH & PRINCY TO SIGN OFF]: Confirm P-1–P-7 text, mark Verified by author = YES only for personally inspected papers` |
 
-- **Per-script tool attribution (`data_loader.py`, `fhn_simulation.py`, `evaluate_models.py`, `src/`, `scripts/`):** Exact per-file tool breakdown is not reconstructed from git metadata alone and remains for author confirmation where needed.
-- **Joint Statement of Responsibility:** `[TO BE SIGNED BY BOTH AUTHORS AFTER PERSONAL VERIFICATION OF CODE, DATA, CITATIONS, AND REPORT TEXT]`
+- **Per-script tool attribution (`data_loader.py`, `fhn_simulation.py`, `evaluate_models.py`, `src/`, `scripts/`):** Exact per-file tool breakdown cannot be reconstructed solely from project records and remains explicitly qualified rather than guessed.
+
+---
+
+## 4. Joint Author Review and Responsibility Confirmation — 29 November 2026
+
+We, **Ashish Beniwal** and **Princy Patel**, confirm that we have reviewed the project documentation describing the research, our respective contributions, methodology, reported results and limitations, and AI-use disclosures.
+
+We confirm that the contribution descriptions are accurate to the best of our knowledge and accept responsibility for the work and disclosures attributed to us in this submission.
+
+Any per-script AI-tool attribution that cannot be reconstructed from project records remains explicitly qualified rather than guessed.
+
+- **Ashish Beniwal** — Confirmed (typed name) — **29 November 2026**
+- **Princy Patel** — Confirmed (typed name) — **29 November 2026**
