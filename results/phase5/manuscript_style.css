@@ -3,7 +3,7 @@
 
 @page {
     size: A4 portrait;
-    margin: 20mm 18mm 20mm 18mm;
+    margin: 16mm 16mm 16mm 16mm;
     @bottom-center {
         content: counter(page);
         font-family: "Times New Roman", Times, "Cambria", serif;
@@ -53,8 +53,8 @@
 /* Base Typography */
 body {
     font-family: "Times New Roman", Times, "Cambria", Georgia, serif;
-    font-size: 10pt;
-    line-height: 1.42;
+    font-size: 9.5pt;
+    line-height: 1.38;
     color: #1a1a1a;
     text-align: justify;
     margin: 0;
