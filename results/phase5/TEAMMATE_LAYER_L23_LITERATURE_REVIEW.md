@@ -11,6 +11,8 @@
 
 ---
 
+> **Note:** Entries labelled 'Literature Expectation', and the assessments that rely on them, have no verified supporting citation and are pending author verification. Only the measurements from specimen 318808427 are verified data. The Lefort et al. (2009) and Mason et al. (1991) attributions for regular-spiking and spike-frequency adaptation were removed because they could not be verified from those papers.
+
 ## 1. Cortical Role and Synaptic Connectivity in Mouse V1
 
 Layer 2/3 (L2/3) comprises the supragranular layers of the primary visual cortex (V1 / VISp) and serves as the principal hub for intracortical association, feature integration, and context-dependent visual processing:
@@ -31,7 +33,7 @@ Layer 2/3 (L2/3) comprises the supragranular layers of the primary visual cortex
 
 ## 2. Electrophysiological Traits: Literature vs. Recorded Specimen Data
 
-In in vitro whole-cell patch-clamp recordings from acute cortical brain slices (Gouwens et al., 2019; Lefort et al., 2009; Mason et al., 1991), L2/3 pyramidal neurons display distinct regular-spiking (RS) electrophysiological features. Below, we compare literature expectations with the actual measurements from Specimen `318808427`:
+Below, we compare literature expectations with the actual measurements from Specimen `318808427`:
 
 ### 2.1 Resting Membrane Potential ($V_{\mathrm{rest}}$)
 - **Literature Expectation:** $-70.0\text{ mV}$ to $-80.0\text{ mV}$.

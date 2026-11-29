@@ -1,3 +1,5 @@
+> **Status: Supplementary literature draft. Not integrated into the main manuscript. The primary Layer 5 section is the Phase 5F review (results/phase5/PHASE5F_L5_L6A_LITERATURE_REVIEW.md). Citations in this draft are pending verification.**
+
 # Layer 5 (Population C) Literature Review and Electrophysiological Validation Report
 
 **Course Project:** Introduction to Neural & Cognitive Modelling (INCM)  
@@ -10,6 +12,8 @@
 **Designated Calibration Sweep:** Sweep 51 (+410.0 pA, 1.0 s step, 200 kHz sampling)  
 
 ---
+
+> **Note:** Entries labelled 'Literature Expectation', and the assessments that rely on them, have no verified supporting citation and are pending author verification. Only the measurements from specimen 471129934 are verified data. The Markram et al. (1997) attributions were removed because that paper concerns synaptic physiology, and the Kasper et al. (1994) attributions for sag, rheobase and adaptation were removed because they could not be verified from that paper.
 
 ## 1. Cortical Role and Synaptic Connectivity in Mouse V1
 
@@ -31,8 +35,6 @@ Layer 5 (L5) represents the primary infragranular output layer of the cerebral c
 ---
 
 ## 2. Electrophysiological Traits: Literature vs. Recorded Specimen Data
-
-In in vitro slice electrophysiology (Gouwens et al., 2019; Markram et al., 1997; Kasper et al., 1994), L5 pyramidal cells exhibit a distinct physiological profile characterized by low input resistance, high rheobase, hyperpolarization-activated inward rectification ($I_{\mathrm{h}}$ sag), and strong adaptation:
 
 ### 2.1 Resting Membrane Potential ($V_{\mathrm{rest}}$)
 - **Literature Expectation:** $-67.0\text{ mV}$ to $-75.0\text{ mV}$.
